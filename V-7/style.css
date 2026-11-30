@@ -2801,20 +2801,12 @@ button {
 }
 
 .uyari-serit {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: 16px;
-  align-items: start;
+  display: block;
+  text-align: left;
   margin-top: clamp(40px, 5vw, 64px);
   padding: 20px 24px;
   border-radius: var(--yaricap-l);
   background: var(--uyari-sis);
-}
-
-.uyari-serit > .ti {
-  color: var(--uyari);
-  font-size: 26px;
-  vertical-align: 0;
 }
 
 .uyari-serit strong {
