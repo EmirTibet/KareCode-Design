@@ -639,8 +639,10 @@ button {
   border-radius: var(--yaricap-tam);
   background: var(--yuzey);
   color: var(--metin-2);
+  max-width: 100%;
   font-size: 0.88rem;
   font-weight: 500;
+  white-space: nowrap;
   justify-self: start;
 }
 
@@ -2484,7 +2486,7 @@ button {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  align-items: end;
+  align-items: center;
   gap: 16px;
   margin: clamp(64px, 8vw, 104px) 0 24px;
 }
@@ -4038,7 +4040,33 @@ fieldset.alan {
   }
 
   .kcl-tanitim__metin {
-    padding: 16px 10px;
+    justify-items: stretch;
+    padding: 20px 0 4px;
+  }
+
+  .kcl-tanitim__metin h3,
+  .kcl-tanitim__metin p {
+    padding-inline: 20px;
+  }
+
+  .kcl-tanitim__kart {
+    padding: 20px;
+  }
+
+  .uyari-serit {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding: 20px;
+    text-align: left;
+  }
+
+  .uyari-serit > .ti {
+    font-size: 24px;
+    line-height: 1;
+  }
+
+  .uyari-serit strong {
+    margin-bottom: 6px;
   }
 }
 
