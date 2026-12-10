@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="tr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Özellikler: Captive Portal, Dijital Ayak İzi ve KCLogger | KareCode</title>
+  <meta name="description" content="Captive portal nasıl çalışır, sahte portal nasıl anlaşılır, dijital ayak izi nasıl küçültülür ve KCLogger misafir ağlarına ne sunar? Etkileşimli ve sade anlatım.">
+  <link rel="icon" type="image/png" href="./assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap&subset=latin-ext">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.31.0/dist/tabler-icons.min.css">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">İçeriğe geç</a>
+
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner">
+      <a class="logo" href="./index.html" aria-label="KareCode anasayfa">
+        <img src="./assets/karecode-logo-light.png" alt="KareCode" width="150" height="27">
+      </a>
+      <nav class="nav" id="nav" aria-label="Ana menü">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="./index.html">Anasayfa</a></li>
+          <li><a class="nav__link" href="./hakkimizda.html">Hakkımızda</a></li>
+          <li><a class="nav__link" href="./ozellikler.html" aria-current="page">Özellikler</a></li>
+          <li><a class="nav__link" href="https://kclogger.com" target="_blank" rel="noopener noreferrer">KCLogger<span class="sr-only"> (yeni sekmede açılır)</span></a></li>
+          <li><a class="nav__link" href="./iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menüyü aç">
+        <i class="ti ti-menu-2" aria-hidden="true"></i>
+        <i class="ti ti-x" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero" data-hero aria-labelledby="page-title">
+      <div class="hero__frame">
+        <svg class="waves" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+          <g class="wave wave--1" data-depth="5"><g class="wave__inner"><path d="M360 940 C 500 780 640 712 830 700 C 1010 688 1070 566 1190 476 C 1300 394 1390 380 1500 320 L 1500 940 Z"/></g></g>
+          <g class="wave wave--2" data-depth="9"><g class="wave__inner"><path d="M1236 146 C 1286 116 1366 124 1378 174 C 1390 224 1326 246 1282 230 C 1240 214 1206 172 1236 146 Z"/><path d="M560 940 C 680 812 806 778 948 766 C 1106 754 1160 646 1258 566 C 1338 502 1410 484 1500 450 L 1500 940 Z"/></g></g>
+          <g class="wave wave--3" data-depth="13"><g class="wave__inner"><path d="M720 940 C 820 862 904 838 1026 826 C 1156 814 1206 724 1294 664 C 1364 616 1426 602 1500 584 L 1500 940 Z"/></g></g>
+          <g class="wave wave--4" data-depth="18"><g class="wave__inner"><path d="M860 940 C 944 888 1014 876 1104 870 C 1214 862 1264 794 1334 752 C 1394 716 1436 712 1500 700 L 1500 940 Z"/></g></g>
+          <g class="wave wave--5" data-depth="24"><g class="wave__inner"><path d="M1000 940 C 1062 906 1122 902 1184 904 C 1262 906 1314 854 1372 828 C 1414 810 1446 806 1500 798 L 1500 940 Z"/></g></g>
+        </svg>
+        <div class="hero__inner">
+          <div class="hero__text" data-hero-text>
+            <p class="eyebrow" data-reveal>Özellikler</p>
+            <h1 class="title-xl" id="page-title" data-reveal style="--i:1">Üç konu, <em>kendi hızınızda</em> keşfedin.</h1>
+            <p class="lead" data-reveal style="--i:2">Her bölüm dokunarak ya da kaydırarak ilerleyen bir anlatım sunuyor. Captive portalın arkasındaki akışı izleyin, aktif ve pasif iz arasındaki farkı görün, KCLogger'ın neler sunduğunu inceleyin.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="subnav" aria-label="Bölümler">
+      <div class="subnav__inner glass" data-subnav>
+        <a href="#captive-portal"><i class="ti ti-wifi" aria-hidden="true"></i> Captive Portal</a>
+        <a href="#digital-footprint"><i class="ti ti-fingerprint" aria-hidden="true"></i> Dijital Ayak İzi</a>
+        <a href="#kclogger"><i class="ti ti-shield-lock" aria-hidden="true"></i> KCLogger</a>
+      </div>
+    </nav>
+
+    <section class="topic section" id="captive-portal" aria-labelledby="cp-title">
+      <div class="container">
+        <div class="topic__head">
+          <div>
+            <p class="topic__num" aria-hidden="true" data-reveal>01</p>
+            <p class="eyebrow" data-reveal style="--i:1">Ağ güvenliği</p>
+            <h2 class="title-l" id="cp-title" data-reveal style="--i:2">Captive Portal nedir?</h2>
+          </div>
+          <p class="lead" data-reveal style="--i:3">Captive portal, halka açık bir Wi-Fi ağına bağlandığınızda internete çıkmadan önce karşınıza gelen giriş sayfasıdır. Otel, havalimanı, kafe, hastane ve yurt gibi yerlerde ağı kimin, ne zaman kullandığını düzenler; kullanım koşullarını onaylatır ve kullanıcıyı doğrular.</p>
+        </div>
+
+        <h3 class="subheading title-m" data-reveal><span><i class="ti ti-route" aria-hidden="true"></i></span>Nasıl çalışır?</h3>
+        <p class="subheading-desc" data-reveal>Sayfayı kaydırın. Her adımda ağ sahnesi değişir ve bağlantınızın o an nerede olduğunu gösterir.</p>
+
+        <div class="flow" data-flow>
+          <div class="flow__stage" aria-hidden="true">
+            <div class="net">
+              <svg viewBox="0 0 520 380" focusable="false">
+                <path class="net__line" d="M70 290 C 90 200 130 140 190 110"/>
+                <path class="net__line" d="M190 110 C 260 120 300 200 340 270"/>
+                <path class="net__line" d="M340 270 C 380 200 410 140 455 100"/>
+                <path class="net__lock-line" d="M190 110 C 280 60 380 70 455 100"/>
+                <path class="net__line-active" data-segment="1" d="M70 290 C 90 200 130 140 190 110"/>
+                <path class="net__line-active net__line-active--accent" data-segment="2" d="M190 110 C 260 120 300 200 340 270"/>
+                <path class="net__line-active" data-segment="3" d="M190 110 C 260 120 300 200 340 270"/>
+                <path class="net__line-active" data-segment="4" d="M340 270 C 380 200 410 140 455 100"/>
+                <circle class="net__packet" r="7" cx="0" cy="0" data-net-packet/>
+              </svg>
+              <div class="net__node" style="--x:13.5%;--y:76%" data-node="1"><i class="ti ti-device-mobile"></i>Cihazınız</div>
+              <div class="net__node" style="--x:36.5%;--y:29%" data-node="2"><i class="ti ti-router"></i>Erişim noktası</div>
+              <div class="net__node" style="--x:65.4%;--y:71%" data-node="3"><i class="ti ti-login"></i>Giriş sayfası</div>
+              <div class="net__node" style="--x:87.5%;--y:26%" data-node="4"><i class="ti ti-world"></i>İnternet</div>
+            </div>
+            <div class="net__status">
+              <i class="ti ti-info-circle"></i>
+              <p data-net-status><strong>Ağa bağlandınız</strong>IP adresi alındı, internet çıkışı henüz kapalı.</p>
+            </div>
+          </div>
+
+          <ol class="flow__steps">
+            <li class="flow__step is-active" data-step="1" data-status-title="Ağa bağlandınız" data-status="IP adresi alındı, internet çıkışı henüz kapalı.">
+              <span class="flow__step-num">Adım 01</span>
+              <h4>Ağı seçersiniz</h4>
+              <p>Telefonunuz ya da bilgisayarınız açık bir misafir ağına bağlanır. Cihaz ağdan bir IP adresi alır, ancak internete çıkış henüz açılmamıştır. Bu noktada yalnızca yerel ağın içindesiniz.</p>
+            </li>
+            <li class="flow__step" data-step="2" data-status-title="Yönlendiriliyorsunuz" data-status="İlk web isteğiniz yakalandı ve giriş sayfasına çevrildi.">
+              <span class="flow__step-num">Adım 02</span>
+              <h4>Giriş sayfasına yönlendirilirsiniz</h4>
+              <p>Ağ, açmaya çalıştığınız ilk sayfayı yakalar ve sizi işletmenin giriş sayfasına yönlendirir. Çoğu telefon bunu kendiliğinden fark eder ve giriş penceresini otomatik açar.</p>
+            </li>
+            <li class="flow__step" data-step="3" data-status-title="Doğrulama" data-status="Koşullar onaylandı, kimlik bilgisi doğrulanıyor.">
+              <span class="flow__step-num">Adım 03</span>
+              <h4>Kimliğinizi doğrularsınız</h4>
+              <p>Kullanım koşullarını onaylarsınız. İşletmenin seçtiği yönteme göre SMS ile gelen bir kodla, oda numarasıyla ya da benzeri bir bilgiyle doğrulanırsınız.</p>
+            </li>
+            <li class="flow__step" data-step="4" data-status-title="İnternet açık" data-status="Oturum başladı. Erişim bilgileri yasal gerekliliklere göre kaydedilir.">
+              <span class="flow__step-num">Adım 04</span>
+              <h4>Erişim açılır, kayıt tutulur</h4>
+              <p>Doğrulamadan sonra internet açılır. Türkiye'de misafirlerine internet sunan işletmeler, 5651 sayılı Kanun kapsamında erişim kayıtlarını saklamakla yükümlü olabilir. Kapsam işletmenin türüne göre değişir.</p>
+            </li>
+          </ol>
+        </div>
+
+        <h3 class="subheading title-m" data-reveal><span><i class="ti ti-alert-triangle" aria-hidden="true"></i></span>Sahte portal riskleri</h3>
+        <p class="subheading-desc" data-reveal>Saldırganlar gerçek ağa benzeyen bir erişim noktası kurup sahte bir giriş sayfası gösterebilir. Aşağıdaki örnek sayfada dikkat etmeniz gereken dört uyarı işareti numaralarla gösterildi.</p>
+
+        <div class="sign">
+          <div class="portal-card" data-reveal aria-hidden="true">
+            <div class="segment portal-card__net">
+              <i class="ti ti-wifi"></i> Ucretsiz_Kafe_WiFi_2
+              <span class="sign-num">1</span>
+            </div>
+            <p class="portal-card__title">İnternete bağlanmak için hesabınızla giriş yapın</p>
+            <div class="segment portal-card__field">E-posta adresiniz</div>
+            <div class="segment portal-card__field">E-posta şifreniz <span class="sign-num">2</span></div>
+            <div class="segment portal-card__warning"><i class="ti ti-clock"></i> Oturumunuz 2 dakika içinde kapanacak! <span class="sign-num">3</span></div>
+            <div class="segment portal-card__btn">Devam etmek için güvenlik profilini yükleyin <span class="sign-num">4</span></div>
+            <p class="note" style="margin-top:16px">Temsili örnektir, gerçek bir işletmeye ait değildir.</p>
+          </div>
+
+          <ol class="sign__list">
+            <li class="sign__item" data-reveal>
+              <span class="sign__item-num" aria-hidden="true">1</span>
+              <div><h4>Benzer ağ adı</h4><p>Sahte erişim noktaları gerçek ağa çok benzeyen adlar kullanır. Ağ adını işletme personeline sorun; sonuna eklenmiş bir rakam ya da "Ucretsiz" gibi bir ek şüphe nedenidir.</p></div>
+            </li>
+            <li class="sign__item" data-reveal style="--i:1">
+              <span class="sign__item-num" aria-hidden="true">2</span>
+              <div><h4>Alakasız bilgi isteği</h4><p>Hiçbir misafir ağı e-posta, sosyal medya ya da banka şifrenizi istemez. Genellikle telefon numarası, oda numarası ya da tek kullanımlık bir kod yeterlidir.</p></div>
+            </li>
+            <li class="sign__item" data-reveal style="--i:2">
+              <span class="sign__item-num" aria-hidden="true">3</span>
+              <div><h4>Acele ettiren dil</h4><p>Geri sayım ve korkutan uyarılar, düşünmeden bilgi girmeniz için kullanılır. Gerçek bir giriş sayfasının sizi sıkıştırması için bir neden yoktur.</p></div>
+            </li>
+            <li class="sign__item" data-reveal style="--i:3">
+              <span class="sign__item-num" aria-hidden="true">4</span>
+              <div><h4>Yükleme isteği</h4><p>Bir giriş sayfası sizden uygulama, profil ya da sertifika yüklemenizi istememelidir. Bu tür dosyalar cihazınızın trafiğini başkasına açabilir.</p></div>
+            </li>
+          </ol>
+        </div>
+
+        <h3 class="subheading title-m" data-reveal><span><i class="ti ti-shield-check" aria-hidden="true"></i></span>Korunma yolları</h3>
+        <p class="subheading-desc" data-reveal>Halka açık bir ağa bağlanmadan önce bu altı adımı uygulayın. Her biri tek başına riski azaltır; birlikte uygulandığında çok daha güçlüdür.</p>
+
+        <div class="protect" data-reveal>
+          <div class="protect__summary">
+            <div class="protect__visual" aria-hidden="true">
+              <svg viewBox="0 0 400 320" focusable="false">
+                <path class="pv-1" d="M-20 340 L -20 120 C 60 90 120 150 200 130 C 280 110 330 60 420 80 L 420 340 Z"/>
+                <path class="pv-2" d="M-20 340 L -20 190 C 70 160 130 220 210 200 C 290 180 340 140 420 150 L 420 340 Z"/>
+                <path class="pv-3" d="M-20 340 L -20 250 C 80 226 140 280 220 262 C 300 244 350 214 420 222 L 420 340 Z"/>
+                <path class="pv-4" d="M-20 340 L -20 300 C 90 286 150 318 230 306 C 310 294 360 276 420 282 L 420 340 Z"/>
+                <path class="pv-arc" d="M120 128 a 110 110 0 0 1 160 0"/>
+                <path class="pv-arc" d="M146 156 a 72 72 0 0 1 108 0"/>
+                <path class="pv-arc" d="M172 184 a 36 36 0 0 1 56 0"/>
+                <circle class="pv-dot" cx="200" cy="206" r="10"/>
+                <circle class="pv-badge" cx="268" cy="196" r="30"/>
+                <path class="pv-check" d="M254 196 l 10 10 l 18 -20"/>
+              </svg>
+            </div>
+            <h4 class="title-s">Bağlanmadan önce</h4>
+            <p class="note">Bu alışkanlıklar otelde, havalimanında ya da kafede, kısacası halka açık her ağda işe yarar.</p>
+          </div>
+          <ol class="protect__list">
+            <li class="measure"><i class="ti ti-users" aria-hidden="true"></i><div><strong>Ağ adını personele sorun</strong><span>Benzer adlı ağlar arasından doğru olanı seçtiğinizden emin olun.</span></div></li>
+            <li class="measure"><i class="ti ti-search" aria-hidden="true"></i><div><strong>Giriş sayfasını sorgulayın</strong><span>Sayfanın işletmeye ait göründüğünü ve yalnızca makul bilgi istediğini kontrol edin.</span></div></li>
+            <li class="measure"><i class="ti ti-key" aria-hidden="true"></i><div><strong>Şifrelerinizi asla girmeyin</strong><span>E-posta, sosyal medya ya da banka şifresi isteyen giriş sayfasından hemen çıkın.</span></div></li>
+            <li class="measure"><i class="ti ti-device-mobile" aria-hidden="true"></i><div><strong>Hassas işlemler için mobil veri</strong><span>Bankacılık gibi işlemleri halka açık ağ yerine mobil veriyle yapın.</span></div></li>
+            <li class="measure"><i class="ti ti-wifi" aria-hidden="true"></i><div><strong>Otomatik bağlanmayı kapatın</strong><span>Cihazınızın açık ağlara kendiliğinden bağlanmasını engelleyin.</span></div></li>
+            <li class="measure"><i class="ti ti-trash" aria-hidden="true"></i><div><strong>İşiniz bitince ağı unutun</strong><span>Kayıtlı ağlardan silin ki cihazınız aynı adlı bir ağa tekrar bağlanmasın.</span></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="topic section" id="digital-footprint" aria-labelledby="df-title">
+      <div class="container">
+        <div class="topic__head">
+          <div>
+            <p class="topic__num" aria-hidden="true" data-reveal>02</p>
+            <p class="eyebrow" data-reveal style="--i:1">Gizlilik</p>
+            <h2 class="title-l" id="df-title" data-reveal style="--i:2">Dijital Ayak İzi nedir?</h2>
+          </div>
+          <p class="lead" data-reveal style="--i:3">Dijital ayak izi, internet kullanırken geride bıraktığınız verilerin bütünüdür. Bir kısmını bilerek paylaşırsınız; bir kısmı ise siz fark etmeden, kullandığınız siteler ve uygulamalar tarafından oluşturulur. Bu izler silinmesi zor, uzun ömürlü kayıtlardır.</p>
+        </div>
+
+        <h3 class="subheading title-m" data-reveal><span><i class="ti ti-clock" aria-hidden="true"></i></span>Aktif mi, pasif mi?</h3>
+        <p class="subheading-desc" data-reveal>Sıradan bir günün beş anı. Anahtarı değiştirin, aynı anların hangi izleri bıraktığını görün.</p>
+
+        <div class="day" data-day data-mode="active">
+          <div class="day__desc" data-reveal>
+            <div class="switch" role="group" aria-label="İz türü" data-mode="active">
+              <span class="switch__thumb" aria-hidden="true"></span>
+              <button type="button" aria-pressed="true" data-mode-pick="active"><i class="ti ti-hand-click" aria-hidden="true"></i> Aktif iz</button>
+              <button type="button" aria-pressed="false" data-mode-pick="passive"><i class="ti ti-eye" aria-hidden="true"></i> Pasif iz</button>
+            </div>
+            <div class="day__def" aria-live="polite">
+              <p data-def="active"><strong>Aktif iz</strong>Bilerek paylaştıklarınız: gönderiler, yorumlar, değerlendirmeler ve formlara yazdığınız bilgiler.</p>
+              <p data-def="passive" hidden><strong>Pasif iz</strong>Farkında olmadan bıraktıklarınız: IP adresi, çerezler, konum, cihaz bilgisi ve kullanım alışkanlıkları.</p>
+            </div>
+          </div>
+
+          <ol class="day__moments">
+            <li class="moment" data-reveal>
+              <span class="moment__time">07:45</span>
+              <span class="moment__icon"><i class="ti ti-news" aria-hidden="true"></i></span>
+              <div><span class="moment__name">Haberler</span><p class="moment__trace"><span data-trace="active">Bir habere yorum yazıp paylaşırsınız.</span><span data-trace="passive">Uygulama hangi haberlerde ne kadar kaldığınızı kaydeder.</span></p></div>
+            </li>
+            <li class="moment" data-reveal style="--i:1">
+              <span class="moment__time">09:30</span>
+              <span class="moment__icon"><i class="ti ti-users" aria-hidden="true"></i></span>
+              <div><span class="moment__name">Profesyonel ağ</span><p class="moment__trace"><span data-trace="active">Profilinize yeni görevinizi eklersiniz.</span><span data-trace="passive">Profilinize kimlerin, ne sıklıkla baktığı işlenir.</span></p></div>
+            </li>
+            <li class="moment" data-reveal style="--i:2">
+              <span class="moment__time">12:40</span>
+              <span class="moment__icon"><i class="ti ti-shopping-cart" aria-hidden="true"></i></span>
+              <div><span class="moment__name">Alışveriş</span><p class="moment__trace"><span data-trace="active">Aldığınız ürüne bir değerlendirme yazarsınız.</span><span data-trace="passive">Gezdiğiniz ürünler çerezlerle reklam profilinize eklenir.</span></p></div>
+            </li>
+            <li class="moment" data-reveal style="--i:3">
+              <span class="moment__time">18:10</span>
+              <span class="moment__icon"><i class="ti ti-map-pin" aria-hidden="true"></i></span>
+              <div><span class="moment__name">Yol tarifi</span><p class="moment__trace"><span data-trace="active">Gittiğiniz mekânı puanlayıp fotoğraf eklersiniz.</span><span data-trace="passive">Konum servisleri gün içindeki güzergâhınızı saklayabilir.</span></p></div>
+            </li>
+            <li class="moment" data-reveal style="--i:4">
+              <span class="moment__time">21:00</span>
+              <span class="moment__icon"><i class="ti ti-wifi" aria-hidden="true"></i></span>
+              <div><span class="moment__name">Kafe Wi-Fi</span><p class="moment__trace"><span data-trace="active">Giriş sayfasına telefon numaranızı yazarsınız.</span><span data-trace="passive">Cihazınızın donanım adresi ve bağlantı zamanı kayda geçer.</span></p></div>
+            </li>
+          </ol>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="topic section" id="kclogger" aria-labelledby="kc-title">
+      <div class="container">
+        <div class="topic__head">
+          <div>
+            <p class="topic__num" aria-hidden="true" data-reveal>03</p>
+            <p class="eyebrow" data-reveal style="--i:1">Ürün</p>
+            <h2 class="title-l" id="kc-title" data-reveal style="--i:2">KCLogger'ı tanıyın</h2>
+          </div>
+          <div data-reveal style="--i:3">
+            <p class="lead">KareCode'un geliştirdiği KCLogger, misafirlerine internet sunan işletmeler için hotspot erişimini ve 5651 sayılı Kanun'a uygun loglamayı tek bir yönetim panelinde toplar. Marka bağımsız yapısıyla router, firewall, switch ve erişim noktalarıyla birlikte çalışacak biçimde tasarlanmıştır.</p>
+            <div class="btn-group" style="margin-top:28px">
+              <a class="btn" href="https://kclogger.com" target="_blank" rel="noopener noreferrer">KCLogger sitesine git<span class="sr-only"> (yeni sekmede açılır)</span></a>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="subheading title-m" data-reveal><span><i class="ti ti-layout-dashboard" aria-hidden="true"></i></span>Neler sunar?</h3>
+        <p class="subheading-desc" data-reveal>Beş şerit, beş başlık. Bir şeride dokunun ya da ok tuşlarıyla aralarında gezinin.</p>
+
+        <div class="strip-picker" data-strip-picker>
+          <div class="strip-row" role="tablist" aria-label="KCLogger özellik başlıkları" data-reveal>
+            <button class="strip-btn" type="button" role="tab" id="tab-logging" aria-selected="true" aria-controls="panel-logging"><span class="strip-btn__inner"><i class="ti ti-database" aria-hidden="true"></i><span class="strip-btn__name">Kayıt</span></span></button>
+            <button class="strip-btn" type="button" role="tab" id="tab-access" aria-selected="false" aria-controls="panel-access" tabindex="-1"><span class="strip-btn__inner"><i class="ti ti-wifi" aria-hidden="true"></i><span class="strip-btn__name">Erişim</span></span></button>
+            <button class="strip-btn" type="button" role="tab" id="tab-management" aria-selected="false" aria-controls="panel-management" tabindex="-1"><span class="strip-btn__inner"><i class="ti ti-layout-dashboard" aria-hidden="true"></i><span class="strip-btn__name">Yönetim</span></span></button>
+            <button class="strip-btn" type="button" role="tab" id="tab-monitoring" aria-selected="false" aria-controls="panel-monitoring" tabindex="-1"><span class="strip-btn__inner"><i class="ti ti-heart-rate-monitor" aria-hidden="true"></i><span class="strip-btn__name">İzleme</span></span></button>
+            <button class="strip-btn" type="button" role="tab" id="tab-reports" aria-selected="false" aria-controls="panel-reports" tabindex="-1"><span class="strip-btn__inner"><i class="ti ti-report-analytics" aria-hidden="true"></i><span class="strip-btn__name">Rapor</span></span></button>
+          </div>
+
+          <div data-reveal style="--i:1">
+            <div class="strip-panel" role="tabpanel" id="panel-logging" aria-labelledby="tab-logging" tabindex="0">
+              <span class="strip-panel__tag">01 · Kayıt</span>
+              <h4>5651 uyumlu, güvenle saklanan kayıtlar</h4>
+              <p>Erişim kayıtları kanunun öngördüğü biçimde tutulur ve seçtiğiniz ortamda saklanır.</p>
+              <ul>
+                <li><i class="ti ti-circle-check" aria-hidden="true"></i><span><b>5651 loglama:</b> Kanuna uygun loglama hizmeti Cloud ya da On-Premise ortamda sunulur.</span></li>
+                <li><i class="ti ti-circle-check" aria-hidden="true"></i><span><b>Şifreli aktarım:</b> Veriler işletmeden sanal sunucuya güçlü şifreleme yöntemleriyle taşınır.</span></li>
+                <li><i class="ti ti-circle-check" aria-hidden="true"></i><span><b>Aktif-aktif yedekleme:</b> Kayıtlar Türkiye'deki iki veri merkezinde, İstanbul ve İzmir'de yedeklenir.</span></li>
+              </ul>
+            </div>
+            <div class="strip-panel" role="tabpanel" id="panel-access" aria-labelledby="tab-access" tabindex="0" hidden>
+              <span class="strip-panel__tag">02 · Erişim</span>
+              <h4>Misafiri karşılayan, ağı koruyan erişim</h4>
+              <p>Misafir ağına bağlanan kullanıcılar captive portal üzerinden karşılanır ve doğrulanır.</p>
+              <ul>
+                <li><i class="ti ti-circle-check" aria-hidden="true"></i><span><b>Hotspot ve doğrulama:</b> Kullanıcı SMS ya da işletmenin tanımladığı yöntemle doğrulanır.</span></li>
+                <li><i class="ti ti-circle-check" aria-hidden="true"></i><span><b>DNS ve URL filtreleme:</b> Kategori bazlı filtrelemeyle ziyaret edilen siteler kontrol edilir, gerektiğinde engellenir.</span></li>
+                <li><i class="ti ti-circle-check" aria-hidden="true"></i><span><b>Marka bağımsız:</b> Piyasadaki router, firewall, switch ve erişim noktalarıyla birlikte çalışacak biçimde tasarlanmıştır.</span></li>
+              </ul>
+            </div>
+            <div class="strip-panel" role="tabpanel" id="panel-management" aria-labelledby="tab-management" tabindex="0" hidden>
+              <span class="strip-panel__tag">03 · Yönetim</span>
+              <h4>Tüm lokasyonlar tek noktadan</h4>
+              <p>Birden fazla şubesi olan işletmeler bile tek bir panelden yönetilir.</p>
+              <ul>
+                <li><i class="ti ti-circle-check" aria-hidden="true"></i><span><b>Merkezi yönetim:</b> Tüm lokasyonlar tek noktadan yönetilir; her kullanıcı kendi panel ekranını düzenleyebilir.</span></li>
+                <li><i class="ti ti-circle-check" aria-hidden="true"></i><span><b>Mobil yönetim:</b> Yönetim paneline mobil uygulama ile her yerden erişilir.</span></li>
+                <li><i class="ti ti-circle-check" aria-hidden="true"></i><span><b>Yetki seviyeleri:</b> Her yönetici yalnızca yetkili olduğu alanları görür ve düzenler.</span></li>
+              </ul>
+            </div>
+            <div class="strip-panel" role="tabpanel" id="panel-monitoring" aria-labelledby="tab-monitoring" tabindex="0" hidden>
+              <span class="strip-panel__tag">04 · İzleme</span>
+              <h4>Donanımın nabzı, canlı</h4>
+              <p>Ağın çalışır durumda kalması kayıtların sürekliliği için de önemlidir.</p>
+              <ul>
+                <li><i class="ti ti-circle-check" aria-hidden="true"></i><span><b>Health Check:</b> Donanımların trafik, sıcaklık ve bağlantı durumu canlı izlenir, gerektiğinde müdahale edilir.</span></li>
+                <li><i class="ti ti-circle-check" aria-hidden="true"></i><span><b>Panelden takip:</b> Kayıtlar seçilen ortamda saklanır ve yönetim panelinden izlenir.</span></li>
+              </ul>
+            </div>
+            <div class="strip-panel" role="tabpanel" id="panel-reports" aria-labelledby="tab-reports" tabindex="0" hidden>
+              <span class="strip-panel__tag">05 · Rapor</span>
+              <h4>Hazır ve size özel raporlar</h4>
+              <p>Kayıtlardan anlamlı özetler çıkarmak için raporlama araçları sunulur.</p>
+              <ul>
+                <li><i class="ti ti-circle-check" aria-hidden="true"></i><span><b>Hazır raporlar:</b> Sık ihtiyaç duyulan rapor türleri hazır gelir.</span></li>
+                <li><i class="ti ti-circle-check" aria-hidden="true"></i><span><b>Özel rapor türleri:</b> İşletmeye özel rapor türleri oluşturulabilir.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="subheading title-m" data-reveal><span><i class="ti ti-route" aria-hidden="true"></i></span>Bir bağlantının yolculuğu</h3>
+        <p class="subheading-desc" data-reveal>Misafirin ağa girişinden kaydın arşivlenmesine kadar genel akış. Kurulum ayrıntıları işletmenin altyapısına göre değişir.</p>
+
+        <div class="route" data-route data-reveal>
+          <div class="route__art" aria-hidden="true">
+            <svg viewBox="0 0 1000 300" focusable="false">
+              <ellipse class="route__cloud" cx="210" cy="250" rx="120" ry="28"/>
+              <ellipse class="route__cloud" cx="520" cy="60" rx="150" ry="30"/>
+              <ellipse class="route__cloud" cx="830" cy="230" rx="110" ry="24"/>
+              <path class="route__path" data-route-path d="M60 220 C 200 60 300 60 370 150 C 440 240 560 260 640 150 C 720 40 860 60 940 120"/>
+              <g class="route__vehicle" data-route-vehicle><circle cx="0" cy="0" r="16"/><circle cx="0" cy="0" r="7"/></g>
+            </svg>
+            <span class="route__stop" style="--x:6%;--y:73.3%"><i class="ti ti-login"></i></span>
+            <span class="route__stop" style="--x:37%;--y:50%"><i class="ti ti-device-mobile-message"></i></span>
+            <span class="route__stop" style="--x:64%;--y:50%"><i class="ti ti-lock"></i></span>
+            <span class="route__stop" style="--x:94%;--y:40%"><i class="ti ti-server"></i></span>
+          </div>
+          <ol class="route__labels">
+            <li><b>Portal karşılar</b><span>Misafir ağa bağlanır, işletmenin giriş sayfası açılır.</span></li>
+            <li><b>Kimlik doğrulanır</b><span>SMS ya da işletmenin tanımladığı yöntemle doğrulama yapılır.</span></li>
+            <li><b>Oturum kaydedilir</b><span>Erişim bilgileri kanunun öngördüğü biçimde kayda alınır, şifreli aktarılır.</span></li>
+            <li><b>Saklanır, raporlanır</b><span>Kayıtlar seçilen ortamda saklanır, panelden izlenir ve raporlanır.</span></li>
+          </ol>
+        </div>
+
+        <div class="warning" data-reveal>
+          <i class="ti ti-alert-triangle" aria-hidden="true"></i>
+          <div>
+            <h4>Yalnızca yetkili ve eğitim amaçlı kullanım</h4>
+            <p>Bu sayfadaki içerik ve örnekler bilgilendirme amaçlıdır. KCLogger gibi kayıt sistemleri yalnızca yetkili kurumlarca, yasal çerçevede ve kullanıcılar bilgilendirilerek kullanılmalıdır. Başkalarının ağ trafiğini izinsiz izlemek suçtur.</p>
+          </div>
+          <a class="btn" href="https://kclogger.com" target="_blank" rel="noopener noreferrer">kclogger.com<span class="sr-only"> (yeni sekmede açılır)</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="cta__inner">
+        <div class="cta__text">
+          <p class="eyebrow eyebrow--dark" data-reveal>Bir sorunuz mu var?</p>
+          <h2 class="title-l" id="cta-title" data-reveal style="--i:1">Konuyu sizin ağınız üzerinden konuşalım.</h2>
+          <p data-reveal style="--i:2">Captive portal kurulumu, erişim kayıtları ya da KCLogger hakkında aklınıza takılanları bize yazın.</p>
+          <div class="btn-group" data-reveal style="--i:3">
+            <a class="btn btn--accent" href="./iletisim.html">İletişime geç <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn--outline" href="mailto:info@karecode.com.tr"><i class="ti ti-mail" aria-hidden="true"></i> E-posta Gönder</a>
+          </div>
+        </div>
+        <div class="bands" data-bands aria-hidden="true">
+          <span class="band" style="--a:0"><span class="band__inner"><svg viewBox="0 0 100 300" preserveAspectRatio="none"><path d="M0 60 C 30 40 60 80 100 50"/><path d="M0 120 C 40 100 60 140 100 110"/><path d="M0 180 C 30 160 70 200 100 170"/><path d="M0 240 C 40 220 60 260 100 230"/></svg></span></span>
+          <span class="band" style="--a:1"><span class="band__inner"><svg viewBox="0 0 100 300" preserveAspectRatio="none"><path d="M0 40 C 40 70 60 20 100 50"/><path d="M0 110 C 30 140 70 90 100 120"/><path d="M0 190 C 40 220 60 160 100 190"/><path d="M0 260 C 30 280 70 240 100 260"/></svg></span></span>
+          <span class="band" style="--a:2"><span class="band__inner"><svg viewBox="0 0 100 300" preserveAspectRatio="none"><path d="M0 70 C 30 50 70 90 100 60"/><path d="M0 140 C 40 120 60 170 100 140"/><path d="M0 210 C 30 190 70 230 100 200"/></svg></span></span>
+          <span class="band" style="--a:3"><span class="band__inner"><svg viewBox="0 0 100 300" preserveAspectRatio="none"><path d="M0 50 C 40 80 60 30 100 60"/><path d="M0 130 C 30 160 70 110 100 140"/><path d="M0 220 C 40 250 60 200 100 230"/></svg></span></span>
+          <div class="chevrons"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="site-footer__pattern" viewBox="0 0 600 400" aria-hidden="true" focusable="false">
+      <path d="M40 380 C 120 300 220 320 300 260 C 380 200 440 120 600 100"/>
+      <path d="M80 400 C 160 330 250 346 330 290 C 410 234 470 166 600 150"/>
+      <path d="M130 400 C 200 360 280 372 360 320 C 440 268 500 214 600 200"/>
+      <path d="M190 400 C 250 384 320 392 390 350 C 460 308 520 262 600 252"/>
+      <path d="M260 400 C 310 396 360 404 420 378 C 480 352 540 312 600 304"/>
+    </svg>
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <img src="./assets/karecode-logo-dark.png" alt="KareCode" width="160" height="29" loading="lazy">
+          <p>Bornova, İzmir merkezli yazılım şirketi KareCode'un siber güvenlik farkındalık sitesi.</p>
+        </div>
+        <nav aria-label="Alt menü">
+          <h2>Sayfalar</h2>
+          <ul>
+            <li><a href="./index.html">Anasayfa</a></li>
+            <li><a href="./hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="./ozellikler.html">Özellikler</a></li>
+            <li><a href="./iletisim.html">İletişim</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Konular</h2>
+          <ul>
+            <li><a href="./ozellikler.html#captive-portal">Captive Portal</a></li>
+            <li><a href="./ozellikler.html#digital-footprint">Dijital Ayak İzi</a></li>
+            <li><a href="./ozellikler.html#kclogger">KCLogger</a></li>
+            <li><a href="https://kclogger.com" target="_blank" rel="noopener noreferrer">kclogger.com<span class="sr-only"> (yeni sekmede açılır)</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>İletişim</h2>
+          <ul>
+            <li><a href="mailto:info@karecode.com.tr"><i class="ti ti-mail" aria-hidden="true"></i> info@karecode.com.tr</a></li>
+            <li><a href="tel:+902323322284"><i class="ti ti-phone" aria-hidden="true"></i> +90 (232) 332 22 84</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Kaz%C4%B1mdirik+Mah.+372%2F10+Sk.+No%3A51+Bornova+%C4%B0zmir" target="_blank" rel="noopener noreferrer"><i class="ti ti-map-pin" aria-hidden="true"></i> Bornova / İzmir<span class="sr-only"> (haritada, yeni sekmede açılır)</span></a></li>
+          </ul>
+          <ul class="social" aria-label="Sosyal medya">
+            <li><a href="https://www.facebook.com/karecode" target="_blank" rel="noopener noreferrer" aria-label="Facebook (yeni sekmede açılır)"><i class="ti ti-brand-facebook" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.linkedin.com/company/karecode-yazilim/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (yeni sekmede açılır)"><i class="ti ti-brand-linkedin" aria-hidden="true"></i></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> Karecode Dijital Servisler Yazılım ve Teknoloji Hizmetleri A.Ş.</p>
+        <p>İçerikler bilgilendirme ve farkındalık amaçlıdır.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

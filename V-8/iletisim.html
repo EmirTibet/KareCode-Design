@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="tr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İletişim | KareCode</title>
+  <meta name="description" content="KareCode ile iletişime geçin: KCLogger, captive portal, misafir ağları ve siber güvenlik farkındalığı hakkında sorularınız için e-posta, telefon ve adres bilgileri.">
+  <link rel="icon" type="image/png" href="./assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap&subset=latin-ext">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.31.0/dist/tabler-icons.min.css">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">İçeriğe geç</a>
+
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner">
+      <a class="logo" href="./index.html" aria-label="KareCode anasayfa">
+        <img src="./assets/karecode-logo-light.png" alt="KareCode" width="150" height="27">
+      </a>
+      <nav class="nav" id="nav" aria-label="Ana menü">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="./index.html">Anasayfa</a></li>
+          <li><a class="nav__link" href="./hakkimizda.html">Hakkımızda</a></li>
+          <li><a class="nav__link" href="./ozellikler.html">Özellikler</a></li>
+          <li><a class="nav__link" href="https://kclogger.com" target="_blank" rel="noopener noreferrer">KCLogger<span class="sr-only"> (yeni sekmede açılır)</span></a></li>
+          <li><a class="nav__link" href="./iletisim.html" aria-current="page">İletişim</a></li>
+        </ul>
+      </nav>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menüyü aç">
+        <i class="ti ti-menu-2" aria-hidden="true"></i>
+        <i class="ti ti-x" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero" data-hero aria-labelledby="page-title">
+      <div class="hero__frame">
+        <svg class="waves" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+          <g class="wave wave--1" data-depth="5"><g class="wave__inner"><path d="M360 940 C 500 780 640 712 830 700 C 1010 688 1070 566 1190 476 C 1300 394 1390 380 1500 320 L 1500 940 Z"/></g></g>
+          <g class="wave wave--2" data-depth="9"><g class="wave__inner"><path d="M560 940 C 680 812 806 778 948 766 C 1106 754 1160 646 1258 566 C 1338 502 1410 484 1500 450 L 1500 940 Z"/></g></g>
+          <g class="wave wave--3" data-depth="13"><g class="wave__inner"><path d="M720 940 C 820 862 904 838 1026 826 C 1156 814 1206 724 1294 664 C 1364 616 1426 602 1500 584 L 1500 940 Z"/></g></g>
+          <g class="wave wave--4" data-depth="18"><g class="wave__inner"><path d="M1300 286 C 1332 268 1376 276 1382 304 C 1388 332 1352 346 1326 336 C 1300 326 1280 300 1300 286 Z"/><path d="M860 940 C 944 888 1014 876 1104 870 C 1214 862 1264 794 1334 752 C 1394 716 1436 712 1500 700 L 1500 940 Z"/></g></g>
+        </svg>
+        <div class="hero__inner">
+          <div class="hero__text" data-hero-text>
+            <p class="eyebrow" data-reveal>İletişim</p>
+            <h1 class="title-xl" id="page-title" data-reveal style="--i:1">Sorunuzu <em>bize yazın.</em></h1>
+            <p class="lead" data-reveal style="--i:2">KCLogger, misafir ağları ya da bu sitedeki içerikler hakkında formu doldurabilir veya bilgilerimizden bize doğrudan ulaşabilirsiniz.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="form-title">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="form-box" data-reveal>
+            <h2 class="title-m" id="form-title">Mesaj formu</h2>
+            <p>Şirket adı dışındaki tüm alanlar zorunludur. Bu site mesajları bir sunucuya göndermez: "Mesajı hazırla" düğmesine bastığınızda mesajınız e-posta uygulamanızda taslak olarak açılır, siz gönderdiğinizde bize ulaşır.</p>
+            <form class="form" data-form action="mailto:info@karecode.com.tr" method="post" enctype="text/plain" novalidate>
+              <div class="field">
+                <label for="name">Ad Soyad</label>
+                <input id="name" name="name" type="text" data-mask="letters" autocomplete="name" required minlength="2" maxlength="80" aria-describedby="name-error">
+                <p class="field__error" id="name-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="company">Şirket adı <small>(isteğe bağlı)</small></label>
+                <input id="company" name="company" type="text" autocomplete="organization" maxlength="80" data-mask="company" aria-describedby="company-error">
+                <p class="field__error" id="company-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="email">E-posta</label>
+                <input id="email" name="email" type="email" data-mask="email" autocomplete="email" inputmode="email" required maxlength="120" aria-describedby="email-error">
+                <p class="field__error" id="email-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="phone">Telefon</label>
+                <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="11" placeholder="05XXXXXXXXX" required data-mask="digits" aria-describedby="phone-hint phone-error">
+                <span class="field__hint" id="phone-hint">11 haneli, 0 ile başlar.</span>
+                <p class="field__error" id="phone-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="subject">Konu</label>
+                <select id="subject" name="subject" required aria-describedby="subject-error">
+                  <option value="">Bir konu seçin</option>
+                  <option>Genel bilgi</option>
+                  <option>KCLogger</option>
+                  <option>Captive Portal</option>
+                  <option>Dijital ayak izi</option>
+                  <option>İş birliği</option>
+                  <option>Diğer</option>
+                </select>
+                <p class="field__error" id="subject-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="message">Mesajınız</label>
+                <textarea id="message" name="message" required minlength="20" maxlength="1000" aria-describedby="message-hint message-error"></textarea>
+                <div class="field__hint"><span id="message-hint">En az 20 karakter.</span><span data-counter aria-hidden="true">0 / 1000</span></div>
+                <p class="field__error" id="message-error" aria-live="polite"></p>
+              </div>
+
+              <div class="form-status form-status--error" data-form-error role="alert">
+                <i class="ti ti-alert-triangle" aria-hidden="true"></i>
+                <p data-form-error-text>Formda düzeltilmesi gereken alanlar var.</p>
+              </div>
+              <div class="form-status form-status--info" data-form-info role="status">
+                <i class="ti ti-mail-forward" aria-hidden="true"></i>
+                <p>E-posta uygulamanızda bir taslak açılmış olmalı. Mesajınız, taslağı siz gönderdiğinizde bize ulaşır. Uygulama açılmadıysa <a href="mailto:info@karecode.com.tr" data-mailto-fallback>taslağı yeniden açın</a> ya da doğrudan <a href="mailto:info@karecode.com.tr">info@karecode.com.tr</a> adresine yazın.</p>
+              </div>
+
+              <div class="form__footer">
+                <button class="btn" type="submit">Mesajı hazırla <i class="ti ti-arrow-right" aria-hidden="true"></i></button>
+                <p>Alternatif olarak doğrudan <a href="mailto:info@karecode.com.tr">info@karecode.com.tr</a> adresine yazabilirsiniz.</p>
+              </div>
+            </form>
+          </div>
+
+          <div class="info-cards">
+            <a class="info-card glass" href="mailto:info@karecode.com.tr" data-reveal>
+              <i class="ti ti-mail" aria-hidden="true"></i>
+              <span><small>E-posta</small><strong>info@karecode.com.tr</strong></span>
+            </a>
+            <div class="info-card glass" data-reveal style="--i:1">
+              <i class="ti ti-certificate" aria-hidden="true"></i>
+              <span><small>Şirket</small><strong>Karecode Dijital Servisler Yazılım ve Teknoloji Hizmetleri A.Ş.</strong></span>
+            </div>
+            <a class="info-card glass" href="tel:+902323322284" data-reveal style="--i:1">
+              <i class="ti ti-phone" aria-hidden="true"></i>
+              <span><small>Telefon</small><strong>+90 (232) 332 22 84</strong></span>
+            </a>
+            <a class="info-card glass" href="https://www.google.com/maps/search/?api=1&amp;query=Kaz%C4%B1mdirik+Mah.+372%2F10+Sk.+No%3A51+Bornova+%C4%B0zmir" target="_blank" rel="noopener noreferrer" data-reveal style="--i:2">
+              <i class="ti ti-building" aria-hidden="true"></i>
+              <span><small>Genel merkez · haritada aç</small><strong>Kazımdirik Mah. 372/10 Sk. No: 51, Bornova / İzmir</strong><span class="sr-only"> (yeni sekmede açılır)</span></span>
+            </a>
+            <a class="info-card glass" href="https://www.google.com/maps/search/?api=1&amp;query=Gebze+Bili%C5%9Fim+Vadisi+Kocaeli" target="_blank" rel="noopener noreferrer" data-reveal style="--i:3">
+              <i class="ti ti-map-pin" aria-hidden="true"></i>
+              <span><small>Şube · haritada aç</small><strong>Gebze Bilişim Vadisi, Gebze / Kocaeli</strong><span class="sr-only"> (yeni sekmede açılır)</span></span>
+            </a>
+            <div class="info-card glass" data-reveal style="--i:4">
+              <i class="ti ti-share" aria-hidden="true"></i>
+              <span><small>Sosyal medya</small>
+                <ul class="social social--labeled" aria-label="Sosyal medya">
+                  <li><a href="https://www.facebook.com/karecode" target="_blank" rel="noopener noreferrer"><span>Facebook</span><i class="ti ti-brand-facebook" aria-hidden="true"></i><span class="sr-only"> (yeni sekmede açılır)</span></a></li>
+                  <li><a href="https://www.linkedin.com/company/karecode-yazilim/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><i class="ti ti-brand-linkedin" aria-hidden="true"></i><span class="sr-only"> (yeni sekmede açılır)</span></a></li>
+                </ul>
+              </span>
+            </div>
+            <a class="info-card info-card--dark" href="https://kclogger.com" target="_blank" rel="noopener noreferrer" data-reveal style="--i:5">
+              <i class="ti ti-shield-lock" aria-hidden="true"></i>
+              <span><small>Ürün sitesi</small><strong>kclogger.com</strong><span class="sr-only"> (yeni sekmede açılır)</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="faq">
+          <div>
+            <p class="eyebrow" data-reveal>SSS</p>
+            <h2 class="title-l" id="faq-title" data-reveal style="--i:1">Sık sorulan sorular</h2>
+            <p class="note" data-reveal style="--i:2">Aradığınızı bulamazsanız formdan bize yazabilirsiniz.</p>
+          </div>
+          <div class="faq__list" data-faq>
+            <div class="faq__question" data-reveal>
+              <h3><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-1-btn">Form mesajımı nasıl iletiyor?<i class="ti ti-chevron-down" aria-hidden="true"></i></button></h3>
+              <div class="faq__answer" id="faq-1" role="region" aria-labelledby="faq-1-btn" hidden><p>Bu site statik olarak yayınlanır ve bir sunucuya mesaj göndermez. Form, yazdıklarınızı e-posta uygulamanızda taslak olarak açar; mesaj, siz taslağı gönderdiğinizde info@karecode.com.tr adresine ulaşır.</p></div>
+            </div>
+            <div class="faq__question" data-reveal style="--i:1">
+              <h3><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-2-btn">KCLogger hakkında ayrıntılı bilgiyi nereden alırım?<i class="ti ti-chevron-down" aria-hidden="true"></i></button></h3>
+              <div class="faq__answer" id="faq-2" role="region" aria-labelledby="faq-2-btn" hidden><p>Ürünün güncel özellikleri <a href="https://kclogger.com" target="_blank" rel="noopener noreferrer">KCLogger'ın web sitesinde<span class="sr-only"> (yeni sekmede açılır)</span></a> yer alır. Kurumunuza özel sorular için bize e-posta ya da telefonla ulaşabilirsiniz.</p></div>
+            </div>
+            <div class="faq__question" data-reveal style="--i:2">
+              <h3><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-3-btn">Halka açık Wi-Fi'da en önemli önlem nedir?<i class="ti ti-chevron-down" aria-hidden="true"></i></button></h3>
+              <div class="faq__answer" id="faq-3" role="region" aria-labelledby="faq-3-btn" hidden><p>Doğru ağa bağlandığınızdan emin olmak. Ağ adını personelden teyit edin, giriş sayfasının ne istediğine dikkat edin ve hiçbir portalda e-posta ya da banka şifrenizi girmeyin. Ayrıntılar için <a href="./ozellikler.html#captive-portal">Captive Portal bölümüne</a> bakabilirsiniz.</p></div>
+            </div>
+            <div class="faq__question" data-reveal style="--i:3">
+              <h3><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-4-btn">İşletmem için erişim kaydı tutmak zorunlu mu?<i class="ti ti-chevron-down" aria-hidden="true"></i></button></h3>
+              <div class="faq__answer" id="faq-4" role="region" aria-labelledby="faq-4-btn" hidden><p>Misafirlerine internet erişimi sunan işletmeler için 5651 sayılı Kanun kapsamında yükümlülükler bulunabilir. Kapsam işletmenin türüne göre değişir; kesin değerlendirme için hukuk danışmanınıza başvurmanızı öneririz.</p></div>
+            </div>
+            <div class="faq__question" data-reveal style="--i:4">
+              <h3><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-5-btn">Bu site benim hakkımda veri topluyor mu?<i class="ti ti-chevron-down" aria-hidden="true"></i></button></h3>
+              <div class="faq__answer" id="faq-5" role="region" aria-labelledby="faq-5-btn" hidden><p>Bu site çerez kullanmaz ve form verisini bir sunucuya göndermez. Yazı tipleri ve ikonlar Google Fonts ile jsDelivr üzerinden yüklenir; bu hizmetler her web isteğinde olduğu gibi IP adresi gibi standart bağlantı bilgilerini görebilir.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="site-footer__pattern" viewBox="0 0 600 400" aria-hidden="true" focusable="false">
+      <path d="M40 380 C 120 300 220 320 300 260 C 380 200 440 120 600 100"/>
+      <path d="M80 400 C 160 330 250 346 330 290 C 410 234 470 166 600 150"/>
+      <path d="M130 400 C 200 360 280 372 360 320 C 440 268 500 214 600 200"/>
+      <path d="M190 400 C 250 384 320 392 390 350 C 460 308 520 262 600 252"/>
+      <path d="M260 400 C 310 396 360 404 420 378 C 480 352 540 312 600 304"/>
+    </svg>
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <img src="./assets/karecode-logo-dark.png" alt="KareCode" width="160" height="29" loading="lazy">
+          <p>Bornova, İzmir merkezli yazılım şirketi KareCode'un siber güvenlik farkındalık sitesi.</p>
+        </div>
+        <nav aria-label="Alt menü">
+          <h2>Sayfalar</h2>
+          <ul>
+            <li><a href="./index.html">Anasayfa</a></li>
+            <li><a href="./hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="./ozellikler.html">Özellikler</a></li>
+            <li><a href="./iletisim.html">İletişim</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Konular</h2>
+          <ul>
+            <li><a href="./ozellikler.html#captive-portal">Captive Portal</a></li>
+            <li><a href="./ozellikler.html#digital-footprint">Dijital Ayak İzi</a></li>
+            <li><a href="./ozellikler.html#kclogger">KCLogger</a></li>
+            <li><a href="https://kclogger.com" target="_blank" rel="noopener noreferrer">kclogger.com<span class="sr-only"> (yeni sekmede açılır)</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>İletişim</h2>
+          <ul>
+            <li><a href="mailto:info@karecode.com.tr"><i class="ti ti-mail" aria-hidden="true"></i> info@karecode.com.tr</a></li>
+            <li><a href="tel:+902323322284"><i class="ti ti-phone" aria-hidden="true"></i> +90 (232) 332 22 84</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Kaz%C4%B1mdirik+Mah.+372%2F10+Sk.+No%3A51+Bornova+%C4%B0zmir" target="_blank" rel="noopener noreferrer"><i class="ti ti-map-pin" aria-hidden="true"></i> Bornova / İzmir<span class="sr-only"> (haritada, yeni sekmede açılır)</span></a></li>
+          </ul>
+          <ul class="social" aria-label="Sosyal medya">
+            <li><a href="https://www.facebook.com/karecode" target="_blank" rel="noopener noreferrer" aria-label="Facebook (yeni sekmede açılır)"><i class="ti ti-brand-facebook" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.linkedin.com/company/karecode-yazilim/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (yeni sekmede açılır)"><i class="ti ti-brand-linkedin" aria-hidden="true"></i></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> Karecode Dijital Servisler Yazılım ve Teknoloji Hizmetleri A.Ş.</p>
+        <p>İçerikler bilgilendirme ve farkındalık amaçlıdır.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
